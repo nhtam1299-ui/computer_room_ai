@@ -1,0 +1,6 @@
+{
+  "name": "Phòng máy tính ảo",
+  "description": "Ứng dụng mô phỏng phòng máy tính ảo tương tác thông minh dành cho trẻ em với Mascot Hiệp sĩ Clicky hướng dẫn an toàn, tư thế và vận hành.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
